@@ -1,5 +1,17 @@
 [
   {
+    "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+    "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+    "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b00c5fa35cb0e2956884521/master/pass/Michelle-Hunter-BR2099-4.jpg"
+  },
+  {
+    "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+    "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+    "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b00a81e4b64152328996629/master/pass/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg"
+  },
+  {
     "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
     "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
     "pubDate": "Mon, 30 Nov 2026 18:02:03 +0000",
@@ -10,17 +22,5 @@
     "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
     "pubDate": "Mon, 30 Nov 2026 08:00:00 +0000",
     "thumbnail": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif"
-  },
-  {
-    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-    "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-    "pubDate": "Mon, 30 Nov 2026 07:00:00 +0000",
-    "thumbnail": "https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/master/pass/business_alcoholics_anonymous_ai.jpg"
-  },
-  {
-    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "pubDate": "Fri, 27 Nov 2026 07:00:00 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b073e1d34813a006d725bef/master/pass/QANT-CEO-QandA-Business.jpg"
   }
 ]
