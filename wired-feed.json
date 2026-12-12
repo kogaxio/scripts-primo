@@ -1,5 +1,17 @@
 [
   {
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg"
+  },
+  {
+    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg"
+  },
+  {
     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
     "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
     "pubDate": "Fri, 11 Dec 2026 00:00:13 +0000",
@@ -10,17 +22,5 @@
     "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
     "pubDate": "Thu, 10 Dec 2026 23:21:20 +0000",
     "thumbnail": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg"
-  },
-  {
-    "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-    "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-    "pubDate": "Thu, 10 Dec 2026 20:31:32 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg"
-  },
-  {
-    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-    "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-    "pubDate": "Thu, 10 Dec 2026 18:38:50 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg"
   }
 ]
