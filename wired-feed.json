@@ -1,5 +1,11 @@
 [
   {
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+    "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "pubDate": "Wed, 16 Dec 2026 20:45:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
+  },
+  {
     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
     "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
     "pubDate": "Wed, 16 Dec 2026 11:45:00 +0000",
@@ -16,11 +22,5 @@
     "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
     "pubDate": "Tue, 15 Dec 2026 10:00:00 +0000",
     "thumbnail": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png"
-  },
-  {
-    "title": "Google Takes on Meta’s Muse With Gemini Agent",
-    "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-    "pubDate": "Mon, 14 Dec 2026 17:01:57 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg"
   }
 ]
