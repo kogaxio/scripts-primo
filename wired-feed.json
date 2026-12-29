@@ -1,5 +1,17 @@
 [
   {
+    "title": "Get Ready for AI in Your Brain",
+    "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg"
+  },
+  {
+    "title": "The Worst Hacks of 2026",
+    "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif"
+  },
+  {
     "title": "Math Drama Is Officially the Sexiest Drama",
     "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
     "pubDate": "Mon, 28 Dec 2026 11:00:00 +0000",
@@ -10,17 +22,5 @@
     "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
     "pubDate": "Mon, 28 Dec 2026 10:00:00 +0000",
     "thumbnail": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg"
-  },
-  {
-    "title": "Vibe Printing Is the Future of Manufacturing",
-    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-    "pubDate": "Sun, 27 Dec 2026 11:00:00 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg"
-  },
-  {
-    "title": "It’s Official. I’m a Widget Guy Now",
-    "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-    "pubDate": "Sun, 27 Dec 2026 10:30:00 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg"
   }
 ]
