@@ -1,5 +1,17 @@
 [
   {
+    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg"
+  },
+  {
+    "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+    "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "pubDate": "Thu, 31 Dec 2026 10:30:00 +0000",
+    "thumbnail": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg"
+  },
+  {
     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
     "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
     "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
@@ -10,17 +22,5 @@
     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
     "thumbnail": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg"
-  },
-  {
-    "title": "The Worst Hacks of 2026",
-    "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif"
-  },
-  {
-    "title": "Math Drama Is Officially the Sexiest Drama",
-    "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-    "pubDate": "Mon, 28 Dec 2026 11:00:00 +0000",
-    "thumbnail": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg"
   }
 ]
